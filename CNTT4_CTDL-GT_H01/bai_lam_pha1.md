@@ -20,23 +20,23 @@
 > Chấm trực tiếp trên file vaxpoint/hang_doi.py. Đánh dấu `[x]` vào các mục đã làm để tự kiểm tra.
 
 - [x] enqueue
-- [ ] dequeue (gồm trường hợp hàng rỗng và lấy phần tử cuối cùng)
-- [ ] size
+- [x] dequeue (gồm trường hợp hàng rỗng và lấy phần tử cuối cùng)
+- [x] size
 
 ## 4.3. Lịch tiêm có nút Hoàn tác
 
 > Chấm trực tiếp trên file vaxpoint/lich_tiem.py.
 
-- [ ] huy_tiem
-- [ ] hoan_tac
+- [x] huy_tiem
+- [x] hoan_tac
 
 ## 4.4. Nút Làm lại
 
 > Chấm trực tiếp trên file vaxpoint/lich_tiem.py.
 
-- [ ] hoan_tac đẩy thao tác vào \_lam_lai
-- [ ] lam_lai
-- [ ] dat_tiem, huy_tiem xoá hết các thao tác chờ làm lại
+- [x] hoan_tac đẩy thao tác vào \_lam_lai
+- [x] lam_lai
+- [x] dat_tiem, huy_tiem xoá hết các thao tác chờ làm lại
 
 ## 4.5. Đệ quy
 
