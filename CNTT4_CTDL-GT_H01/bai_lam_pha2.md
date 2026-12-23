@@ -6,6 +6,7 @@
 - **Link repository:** https://github.com/duy34514-lang/Tuong_Cong_Duy_CNTT4_CTDL-GT_H09
 - **Hệ điều hành (Windows/macOS):** Windows 11
 - **Phiên bản Python (gõ `python --version`):** Python 3.14.5
+  -- link trò chuyện với AI: https://share.gemini.google/VWbuoZLN2obi
 
 ## 4.6. Khách tiêm rời hàng chờ
 
